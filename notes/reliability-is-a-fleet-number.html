@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KYWWWCP4EE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KYWWWCP4EE');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reliability is a fleet number · Kyle Lastine</title>
+<style>
+:root{--bg:#05080a;--ink:#e6ebe7;--mid:#7f8c85;--rule:#16241c;--green:#5fd18d}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#05080a;--ink:#e6ebe7;--mid:#7f8c85;--rule:#16241c;--green:#5fd18d}}
+:root[data-theme="dark"]{--bg:#05080a;--ink:#e6ebe7;--mid:#7f8c85;--rule:#16241c;--green:#5fd18d}
+html,body{background:var(--bg)}
+body{margin:0;color:var(--ink);font:18px/1.7 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+a{color:inherit}
+article{max-width:640px;margin:0 auto;padding:72px 20px 96px}
+article p{margin:0 0 1.2em;color:#cfd6d1}
+</style>
+</head>
+<body>
+<article>
+<p class="mono" style="font-size:12px;letter-spacing:.14em;margin:0 0 40px"><a href="/" style="color:var(--green);text-decoration:none">KYLE LASTINE</a> <span style="color:var(--mid)">&nbsp;/&nbsp; NOTES</span></p>
+<h1 style="font-size:32px;line-height:1.2;font-weight:600;letter-spacing:-.01em;margin:0 0 8px">Reliability is a fleet number</h1>
+<p class="mono" style="font-size:12px;color:var(--mid);margin:0 0 40px">DEC 2026</p>
+
+<p>Aerospace has a long habit of designing every vehicle as though it were the only one, choosing, testing and documenting each part so that this particular airframe, satellite or rocket never fails. For most of the industry's history that was the right call, because there usually was only one, and losing it meant losing the mission.</p>
+
+<p>That math changes once you are building a hundred of something. When the product is a fleet of drones or a constellation of satellites, the question is no longer whether any single vehicle will fail (some of them will). The question is what fraction of the fleet is doing its job on a given day, and how quickly the rest can be replaced.</p>
+
+<p>Looked at that way, a lot of aerospace convention starts to seem expensive. Space grade and flight qualified parts are excellent, but what they mostly buy is confidence in each individual unit, and they come with long lead times and small production runs that make them very hard to find in the quantities a fleet needs. I would much rather build around a commercial processor that is made by the million and ships next week, even if it fails slightly more often, than wait months for a part that is only marginally better in isolation.</p>
+
+<p>The reliability does not go away; it moves up a level. Each vehicle keeps track of its own health and the health of its neighbors, work shifts to another vehicle when one drops out, and losing a unit becomes a planned event with a known rate rather than the start of a months-long investigation. This is not a new idea outside of aerospace. Nobody running a data center expects every hard drive to survive, only the data on them.</p>
+
+<p>None of this means anything goes. You still need to know your failure rate, design carefully for the failures that matter, and make sure a single flaw in a design or a bad batch of parts cannot take out the whole fleet at once. What changes is the target: you are designing a fleet, and the budget for perfection on any one vehicle gets a lot smaller.</p>
+
+<p>The other half of the job is being honest about what each vehicle will actually face, rather than inheriting requirements written for a different mission. A satellite in low Earth orbit sits mostly inside the protection of Earth's magnetic field and takes a small fraction of the radiation dose of one in geostationary orbit, and a vehicle that only needs to last three years can tolerate wear that would end a fifteen year mission. Once you characterize the environment and weigh it against how long the vehicle really needs to live, a part that would be unacceptable for one mission can turn out to be perfectly reasonable for another, and the requirements come from the mission instead of from habit.</p>
+
+<p>Shipping is a good reminder of where this ends up. Today it can be cheaper to ship a container from Shanghai to Los Angeles than to ship that same container from Los Angeles to many places in the US, and the ocean crossing got that cheap because the whole system was built for volume, not because any one box was treated as precious. I strongly believe aerospace hardware is heading the same way, and the teams that design for the fleet rather than the vehicle will get there first.</p>
+
+<p class="mono" style="font-size:12px;margin-top:56px"><a href="/" style="color:var(--green);text-decoration:none">&larr; BACK</a></p>
+</article>
+</body>
+</html>

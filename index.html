@@ -12,14 +12,76 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kyle Lastine</title>
+<meta name="description" content="Kyle Lastine builds software and avionics for systems spread across many computers in different places.">
 <style>
-  :root { color-scheme: light dark; }
-  body { margin:0; min-height:100vh; display:grid; place-items:center;
-         font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-  h1 { font-size:28px; margin:0; font-weight:600; }
+:root{--bg:#05080a;--ink:#e6ebe7;--mid:#7f8c85;--rule:#16241c;--green:#5fd18d}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#05080a;--ink:#e6ebe7;--mid:#7f8c85;--rule:#16241c;--green:#5fd18d}}
+:root[data-theme="dark"]{--bg:#05080a;--ink:#e6ebe7;--mid:#7f8c85;--rule:#16241c;--green:#5fd18d}
+html,body{background:var(--bg)}
+body{margin:0;color:var(--ink);font:17px/1.6 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+a{color:inherit}
 </style>
 </head>
 <body>
-  <h1>Kyle Lastine</h1>
+<header>
+<img src="globe.svg" alt="Wireframe globe marking Denver, Des Moines, Iowa City, Stennis Space Center and Cape Canaveral" style="position:fixed;top:50%;right:-22vmin;width:118vmin;height:118vmin;transform:translateY(-50%);pointer-events:none;z-index:0">
+<div style="position:fixed;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(5,8,10,.92) 34%,rgba(5,8,10,.35) 62%,rgba(5,8,10,0) 100%);pointer-events:none;z-index:0"></div>
+<div style="position:relative;z-index:1;max-width:560px;padding:96px 24px 0 8vw">
+<p class="mono" style="margin:0;font-size:12px;letter-spacing:.14em;color:var(--green)">KYLE LASTINE</p>
+<p style="margin:40px 0 0;font-size:22px;line-height:1.45">Hi, I'm Kyle. I build software for systems spread across many computers in different places, like a fleet of vehicles coordinating with each other or a control room running hardware hundreds of miles away.</p>
+<p style="margin:18px 0 0;font-size:17px;line-height:1.6;color:var(--mid)">I'm from Des Moines and based in Denver. Most of my work has been real-time control, flight software and the avionics underneath it, from a scripting language for running rocket hardware to kernel changes on spacecraft computers.</p>
+</div>
+</header>
+
+<style>
+main{position:relative;z-index:1;max-width:560px;padding:0 24px 0 8vw}
+section{margin-top:72px}
+h2{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11px;font-weight:400;letter-spacing:.14em;color:var(--green);margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.row{display:grid;grid-template-columns:104px 1fr;gap:0 16px;padding:11px 0}
+.yr{font-size:12px;color:var(--mid);padding-top:3px}
+.row p{margin:0}
+.row .d{color:var(--mid);margin-top:2px;font-size:16px}
+.places{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:12px;color:var(--mid)}
+.places b{font-weight:400;color:var(--green);letter-spacing:.08em}
+@media (max-width:640px){main,header > div{padding-left:20px !important}.row{grid-template-columns:1fr}.yr{padding:0 0 2px}}
+</style>
+<main>
+<section>
+<h2>WORK</h2>
+<div class="row"><div class="yr mono">2025&ndash;NOW</div><div><p>Rendezvous Robotics</p><p class="d">Head of software and avionics. I built the software and avionics organization from scratch, and run ground software, flight software and avionics hardware for in-space assembly at mass scale.</p></div></div>
+<div class="row"><div class="yr mono">2022&ndash;2025</div><div><p>Relativity Space</p><p class="d">Ground software. Built the automation platform that ran hardware across 10+ test and launch sites, and the link between ground and flight software for Terran 1 and Terran R.</p></div></div>
+<div class="row"><div class="yr mono">2022</div><div><p>University of Iowa, Physics</p><p class="d">Research technician. Control software for devices on an aircraft over a ground-to-air link.</p></div></div>
+<div class="row"><div class="yr mono">2021</div><div><p>Collins Aerospace</p><p class="d">Software intern. GPU simulation of RF transceivers.</p></div></div>
+</section>
+
+<section>
+<h2>EDUCATION</h2>
+<div class="row"><div class="yr mono">2019&ndash;2022</div><div><p>University of Iowa</p><p class="d">B.S.E. in Computer Science and Engineering. I was accepted at 15 without a high school diploma and finished the four-year degree in three, graduating at 18.</p></div></div>
+</section>
+
+<section>
+<h2>NOTES</h2>
+<div class="row"><div class="yr mono">DEC 2026</div><div><p><a href="notes/reliability-is-a-fleet-number.html">Reliability is a fleet number</a></p><p class="d">Designing for the fleet instead of the vehicle, and letting the mission set the requirements.</p></div></div>
+<div class="row"><div class="yr mono">DEC 2026</div><div><p><a href="notes/the-procedure-is-the-bottleneck.html">The procedure is the bottleneck</a></p><p class="d">Why the procedure, not the hardware, usually sets the pace of a test campaign.</p></div></div>
+</section>
+
+<section>
+<h2>ON THE MAP</h2>
+<div class="places mono">
+<b>DES MOINES</b><span>Hometown</span>
+<b>IOWA CITY</b><span>Engineering school</span>
+<b>STENNIS</b><span>Relativity Space, test site</span>
+<b>CAPE CANAVERAL</b><span>Relativity Space, launch systems</span>
+<b>DENVER</b><span>Rendezvous Robotics, now</span>
+</div>
+</section>
+
+<section>
+<h2>ELSEWHERE</h2>
+<p class="mono" style="margin:0;font-size:12px;color:var(--mid)"><a href="mailto:kylejlastine@gmail.com">EMAIL</a> &nbsp;/&nbsp; <a href="https://github.com/klastine">GITHUB</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/kyle-lastine/">LINKEDIN</a></p>
+</section>
+<div style="height:96px"></div>
+</main>
 </body>
 </html>

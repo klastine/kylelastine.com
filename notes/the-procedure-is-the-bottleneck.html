@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KYWWWCP4EE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KYWWWCP4EE');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The procedure is the bottleneck · Kyle Lastine</title>
+<style>
+:root{--bg:#05080a;--ink:#e6ebe7;--mid:#7f8c85;--rule:#16241c;--green:#5fd18d}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#05080a;--ink:#e6ebe7;--mid:#7f8c85;--rule:#16241c;--green:#5fd18d}}
+:root[data-theme="dark"]{--bg:#05080a;--ink:#e6ebe7;--mid:#7f8c85;--rule:#16241c;--green:#5fd18d}
+html,body{background:var(--bg)}
+body{margin:0;color:var(--ink);font:18px/1.7 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+a{color:inherit}
+article{max-width:640px;margin:0 auto;padding:72px 20px 96px}
+article p{margin:0 0 1.2em;color:#cfd6d1}
+</style>
+</head>
+<body>
+<article>
+<p class="mono" style="font-size:12px;letter-spacing:.14em;margin:0 0 40px"><a href="/" style="color:var(--green);text-decoration:none">KYLE LASTINE</a> <span style="color:var(--mid)">&nbsp;/&nbsp; NOTES</span></p>
+<h1 style="font-size:32px;line-height:1.2;font-weight:600;letter-spacing:-.01em;margin:0 0 8px">The procedure is the bottleneck</h1>
+<p class="mono" style="font-size:12px;color:var(--mid);margin:0 0 40px">DEC 2026</p>
+
+<p>When a test campaign falls behind, the usual suspects are the hardware: a valve that will not seat, a sensor that reads wrong, a part that has not arrived yet. Those things happen, but in my experience they are rarely what sets the pace. Far more often the hardware is sitting on the stand, ready to go, while the team waits on a change to the procedure that runs it.</p>
+
+<p>A small change to a test sequence, like a longer hold, a new abort limit or a valve opening in a different order, can take a surprising amount of time to get from someone's head into an approved procedure. It has to be written, reviewed by people who understand what it touches, checked against everything else the sequence does, and trusted enough that an operator is willing to run it on real hardware. If that loop takes a day, you get roughly one meaningful change per day, no matter how fast the hardware can turn around.</p>
+
+<p>That makes the procedure itself the thing worth engineering. Treating procedures as code helps a great deal: they live in version control, a change shows up as a readable diff instead of a redlined document, and a reviewer can see exactly what is different from the last run. Being able to dry-run a modified sequence against a simulated version of the stand catches most of the mistakes that would otherwise be found on the real one, and it catches them in minutes.</p>
+
+<p>The bigger lever, though, is separating what changes often from what can actually hurt you. The sequence of a test changes constantly. The limits that keep the hardware and the people around it safe should change rarely, and they should be enforced by the system underneath rather than written into each script. When the dangerous part is bounded somewhere that the procedure cannot override, a change to the sequence carries much less risk, and the review it needs can be lighter and faster without anyone being less careful.</p>
+
+<p>None of this is specific to rockets. A drone flight test, an engine run or a satellite checkout all live or die by how quickly a team can go from "we should try X" to having actually tried it. I strongly believe the most useful number to track in a test campaign is that turnaround time, and that most teams would get more out of shortening it than out of anything they could do to the hardware.</p>
+
+<p class="mono" style="font-size:12px;margin-top:56px"><a href="/" style="color:var(--green);text-decoration:none">&larr; BACK</a></p>
+</article>
+</body>
+</html>
